@@ -19,7 +19,7 @@ import sys
 import tempfile
 from pathlib import Path
 
-ENTRY_TEXT = "AI stocks, not Bitcoin, win the next 12 months: compute scarcity pays in cash today, while Bitcoin's 21-million cap only pays in patience."
+ENTRY_TEXT = "Next 12 months go to AI stocks, not Bitcoin: compute and power are scarce enough to bill customers today, while a 21-million cap waits for a macro impulse."
 
 MAX_CHARS = 180
 MIN_CHARS = 1
